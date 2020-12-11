@@ -6,20 +6,21 @@ Welcome to the go-clouddriver wiki!
 #### Feature Support  
 
 ##### [Operation Support](https://spinnaker.io/reference/providers/kubernetes-v2/#resource-management-policies)
-| Operation |      Options |  Supported |
-|----------|:-------------:|------:|
-| Deploy | | ✔️ |
-| Delete | `mode:dynamic` | ✔️ |
-| Delete | `mode:static` | ✔️ |
-| Delete | `mode:label` | ❌ |
-| Scale| | ✔️ |
-| Undo Rollout | | ❌ |
-| Pause Rollout| | ❌ |
-| Resume Rollout| | ❌ |
-| Patch | `strategy:strategic` | ✔️ |
-| Patch | `strategy:json` | ✔️ |
-| Patch | `strategy:merge` | ✔️ |
-| Rolling Restart | | ✔️ |
+| Operation |      Options |  Supported | Notes |
+|----------|:-------------:|------:|-----------:|
+| Deploy | | ✔️ | |
+| Delete | `mode:dynamic` | ✔️ ||
+| Delete | `mode:static` | ✔️ ||
+| Delete | `mode:label` | ❌ ||
+| Scale| | ✔️ ||
+| Undo Rollout | `mode:` | ✔️ | This operation is ran from the infrastructure page |
+| Undo Rollout | `mode:static` | ❌ | This is the *Undo Rollout* stage |
+| Pause Rollout| | ❌ ||
+| Resume Rollout| | ❌ ||
+| Patch | `strategy:strategic` | ✔️ ||
+| Patch | `strategy:json` | ✔️ ||
+| Patch | `strategy:merge` | ✔️ ||
+| Rolling Restart | | ✔️ ||
 
 ##### [Annotation Support](https://spinnaker.io/reference/providers/kubernetes-v2/#reserved-annotations)
 | Annotation | Supported |
