@@ -13,7 +13,7 @@ Welcome to the go-clouddriver wiki!
 | Delete | `mode:static` | ✔️ |
 | Delete | `mode:label` | ❌ |
 | Scale| | ✔️ |
-| Undo Rollout | | ✔️ |
+| Undo Rollout | | ❌ |
 | Pause Rollout| | ❌ |
 | Resume Rollout| | ❌ |
 | Patch | `strategy:strategic` | ✔️ |
