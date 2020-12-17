@@ -14,7 +14,7 @@ Welcome to the go-clouddriver wiki!
 | Delete | `mode:label` | ❌ ||
 | Scale| | ✔️ ||
 | Undo Rollout | `mode:` | ✔️ | This operation is ran from the infrastructure page |
-| Undo Rollout | `mode:static` | ❌ | This is the *Undo Rollout* stage |
+| Undo Rollout | `mode:static` | ✔️ | This is the *Undo Rollout* stage |
 | Pause Rollout| | ❌ ||
 | Resume Rollout| | ❌ ||
 | Patch | `strategy:strategic` | ✔️ ||
