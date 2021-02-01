@@ -55,8 +55,8 @@ Welcome to the go-clouddriver wiki!
 | `gitlab/file`| ❌ |
 | `bitbucket/file`| ❌ |
 | `http/file`| ✔️ |
-| `kubernetes/configMap`| ❌ |
+| `kubernetes/configMap`| ✔️ |
 | `kubernetes/deployment`| ❌ |
 | `kubernetes/replicaSet`| ❌ |
-| `kubernetes/secret`| ❌ |
+| `kubernetes/secret`| ✔️ |
 | `oracle/object`| ❌ |
