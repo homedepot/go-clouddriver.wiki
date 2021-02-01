@@ -42,3 +42,21 @@ Welcome to the go-clouddriver wiki!
 |----------|------:|
 | `app.kubernetes.io/name`| ✔️ |
 | `app.kubernetes.io/managed-by`| ✔️ |
+
+##### [Artifact Support](https://spinnaker.io/reference/artifacts/types/overview/)
+| Artifact | Supported |
+|----------|------:|
+| `docker/image`| ❌ |
+| `embedded/base64`| ✔️ |
+| `gcs/object`| ❌ |
+| `s3/object`| ❌ |
+| `git/repo`| ✔️ |
+| `github/file`| ✔️ |
+| `gitlab/file`| ❌ |
+| `bitbucket/file`| ❌ |
+| `http/file`| ✔️ |
+| `kubernetes/configMap`| ❌ |
+| `kubernetes/deployment`| ❌ |
+| `kubernetes/replicaSet`| ❌ |
+| `kubernetes/secret`| ❌ |
+| `oracle/object`| ❌ |
