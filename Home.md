@@ -30,7 +30,7 @@ Welcome to the go-clouddriver wiki!
 | `moniker.spinnaker.io/stack`| ❌ |
 | `moniker.spinnaker.io/detail`| ❌ |
 | `caching.spinnaker.io/ignore`| ❌ |
-| `strategy.spinnaker.io/versioned`| ❌ |
+| `strategy.spinnaker.io/versioned`| ✔️ |
 | `strategy.spinnaker.io/use-source-capacity`| ❌ |
 | `strategy.spinnaker.io/max-version-history`| ❌ |
 | `strategy.spinnaker.io/recreate`| ❌ |
