@@ -48,6 +48,7 @@ Welcome to the go-clouddriver wiki!
 |----------|------:|
 | `docker/image`| ❌ |
 | `embedded/base64`| ✔️ |
+| `helm/chart`| ✔️ |
 | `gcs/object`| ❌ |
 | `s3/object`| ❌ |
 | `git/repo`| ✔️ |
