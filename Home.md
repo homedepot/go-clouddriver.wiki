@@ -5,7 +5,7 @@ Welcome to the go-clouddriver wiki!
 
 #### Feature Support  
 
-##### [Operation Support](https://spinnaker.io/reference/providers/kubernetes-v2/#resource-management-policies)
+##### [Kubernetes Operation Support](https://spinnaker.io/reference/providers/kubernetes-v2/#resource-management-policies)
 | Operation |      Options |  Supported | Notes |
 |----------|:-------------:|------:|-----------:|
 | Deploy | | ✔️ | |
