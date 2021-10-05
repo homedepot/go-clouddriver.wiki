@@ -31,9 +31,9 @@ Welcome to the go-clouddriver wiki!
 | `moniker.spinnaker.io/detail`| ❌ |
 | `caching.spinnaker.io/ignore`| ❌ |
 | `strategy.spinnaker.io/versioned`| ✔️ |
-| `strategy.spinnaker.io/use-source-capacity`| ❌ |
-| `strategy.spinnaker.io/max-version-history`| ❌ |
-| `strategy.spinnaker.io/recreate`| ❌ |
+| `strategy.spinnaker.io/use-source-capacity`| ✔️ |
+| `strategy.spinnaker.io/max-version-history`| ✔️ |
+| `strategy.spinnaker.io/recreate`| ✔️ |
 | `strategy.spinnaker.io/replace`| ❌ |
 | `traffic.spinnaker.io/load-balancers`| ❌ |
 
@@ -46,10 +46,10 @@ Welcome to the go-clouddriver wiki!
 ##### [Artifact Support](https://spinnaker.io/reference/artifacts/types/overview/)
 | Artifact | Supported |
 |----------|------:|
-| `docker/image`| ❌ |
+| `docker/image`| ✔️ |
 | `embedded/base64`| ✔️ |
 | `helm/chart`| ✔️ |
-| `gcs/object`| ❌ |
+| `gcs/object`| ✔️ |
 | `s3/object`| ❌ |
 | `git/repo`| ✔️ |
 | `github/file`| ✔️ |
@@ -57,7 +57,7 @@ Welcome to the go-clouddriver wiki!
 | `bitbucket/file`| ❌ |
 | `http/file`| ✔️ |
 | `kubernetes/configMap`| ✔️ |
-| `kubernetes/deployment`| ❌ |
-| `kubernetes/replicaSet`| ❌ |
+| `kubernetes/deployment`| ✔️ |
+| `kubernetes/replicaSet`| ✔️ |
 | `kubernetes/secret`| ✔️ |
 | `oracle/object`| ❌ |
