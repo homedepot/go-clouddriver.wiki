@@ -12,6 +12,8 @@ Welcome to the go-clouddriver wiki!
 | Delete | `mode:dynamic` | ✔️ ||
 | Delete | `mode:static` | ✔️ ||
 | Delete | `mode:label` | ✔️ ||
+| Disable| | ❌ ||
+| Enable| | ❌ ||
 | Scale| | ✔️ ||
 | Undo Rollout | `mode:` | ✔️ | This operation is ran from the infrastructure page |
 | Undo Rollout | `mode:static` | ✔️ | This is the *Undo Rollout* stage |
@@ -35,7 +37,7 @@ Welcome to the go-clouddriver wiki!
 | `strategy.spinnaker.io/max-version-history`| ✔️ |
 | `strategy.spinnaker.io/recreate`| ✔️ |
 | `strategy.spinnaker.io/replace`| ❌ |
-| `traffic.spinnaker.io/load-balancers`| ❌ |
+| `traffic.spinnaker.io/load-balancers`| ✔️ |
 
 ##### [Label Support](https://spinnaker.io/reference/providers/kubernetes-v2/#reserved-labels)
 | Label | Supported |
