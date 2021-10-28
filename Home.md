@@ -13,7 +13,7 @@ Welcome to the go-clouddriver wiki!
 | Delete | `mode:static` | ✔️ ||
 | Delete | `mode:label` | ✔️ ||
 | Disable| | ✔️ ||
-| Enable| | ❌ ||
+| Enable| | ✔️ ||
 | Scale| | ✔️ ||
 | Undo Rollout | `mode:` | ✔️ | This operation is ran from the infrastructure page |
 | Undo Rollout | `mode:static` | ✔️ | This is the *Undo Rollout* stage |
