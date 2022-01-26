@@ -36,7 +36,7 @@ Welcome to the go-clouddriver wiki!
 | `strategy.spinnaker.io/use-source-capacity`| ✔️ |
 | `strategy.spinnaker.io/max-version-history`| ✔️ |
 | `strategy.spinnaker.io/recreate`| ✔️ |
-| `strategy.spinnaker.io/replace`| ❌ |
+| `strategy.spinnaker.io/replace`|  ✔️ |
 | `traffic.spinnaker.io/load-balancers`| ✔️ |
 
 ##### [Label Support](https://spinnaker.io/reference/providers/kubernetes-v2/#reserved-labels)
