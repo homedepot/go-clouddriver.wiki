@@ -1,4 +1,4 @@
-Welcome to the go-clouddriver wiki!
+Welcome to the Go Clouddriver wiki!
 
 <img src="https://github.com/homedepot/go-clouddriver/blob/media/clouddriver.png" width="125">
 
