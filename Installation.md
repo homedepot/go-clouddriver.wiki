@@ -13,7 +13,7 @@ The following instructions will guide you through deploying Go Clouddriver along
 - [spin-clouddriver](../deployments/spin-clouddriver.yaml), the first icon on the left, is a Kubernetes service that has been set to select `cluster: spin-go-clouddriver`.
 - [spin-doctor](../deployments/spin-doctor.yaml), the second icon is a [KrakenD](https://www.krakend.io/) API gateway. It is responsible for grabbng info from both Go Clouddriver and Clouddriver, combining the responses, and returning them to the client. It also adds a caching layer for the Applications API as multiple users will not overwhelm Kubernetes clusters when listing server groups, server group managers, and load balancers. **TODO: we are working on open-sourcing the KrakenD config in this repo.**
 - [spin-router](../deployments/spin-router.yaml), is a Javascript proxy that routes to either Go Clouddriver or Clouddriver OSS, depending on where the Kubernetes provider lives. It defaults to routing to Go Clouddriver by calling the `/v1/kubernetes/providers/{name}`, if this does not return 200 OK, then the request is routed to Clouddriver OSS at `http://clouddriver.spinnaker:7200`. **TODO: we are working on open-sourcing this proxy.** 
-- [spin-go-clouddriver](../deployments/spin-go-clouddriver.yaml), is the Go rewrite of the Kubernetes portion of Clouddriver OSS.
+- [go-clouddriver](../deployments/spin-go-clouddriver.yaml), is the Go rewrite of the Kubernetes portion of Clouddriver OSS.
 
 Resources not included in the image but are necessary for deployment:
 - [spin-doctor-service](deployments/spin-doctor-service.yaml), the service fronting Spin Doctor
