@@ -1,3 +1,40 @@
-Coming soon!
-
 <img src="https://github.com/homedepot/go-clouddriver/blob/media/clouddriver.png" width="125">
+
+# Prerequisites
+
+Go Clouddriver uses a sidecar [Arcade](https://github.com/homedepot/arcade) to authenticate to all its Kubernetes providers. It is a simple API, but you need to validate that it supports your Kubernetes infrastructure. Please [open an issue in Arcade](https://github.com/homedepot/arcade/issues) to have your authentication method supported.
+
+# Instructions
+
+The following instructions will guide you through deploying Go Clouddriver alongside Clouddriver OSS in a Kubernetes environment. We will be putting two proxies in front of both Clouddriver deployments for the purpose of routing requests based on where the account lives and caching. This will allow you to migrate accounts from OSS to Go Clouddriver (or migrate back) if there are any issues found in your setup. When completed, your deployment setup should look like this:
+
+![spin-proxy-full](https://user-images.githubusercontent.com/7597848/216363403-e4690dbd-398e-455e-9b29-8d36025d2e89.png)
+
+- [spin-clouddriver](deployments/spin-clouddriver.yaml), the first icon on the left, is a Kubernetes service that has been set to select `cluster: spin-go-clouddriver`.
+- [spin-doctor](deployments/spin-doctor.yaml), the second icon is a [KrakenD](https://www.krakend.io/) API gateway. It is responsible for grabbng info from both Go Clouddriver and Clouddriver, combining the responses, and returning them to the client. It also adds a caching layer for the Applications API as multiple users will not overwhelm Kubernetes clusters when listing server groups, server group managers, and load balancers. **TODO: we are working on open-sourcing the KrakenD config in this repo.**
+- [spin-router](deployments/spin-router.yaml), is a Javascript proxy that routes to either Go Clouddriver or Clouddriver OSS, depending on where the Kubernetes provider lives. It defaults to routing to Go Clouddriver by calling the `/v1/kubernetes/providers/{name}`, if this does not return 200 OK, then the request is routed to Clouddriver OSS at `http://clouddriver.spinnaker:7200`. **TODO: we are working on open-sourcing this proxy.** 
+
+Resources not included in the image but are necessary for deployment:
+- [spin-doctor-service](deployments/spin-doctor-service.yaml), the service fronting Spin Doctor
+- [spin-router-service](deployments/spin-router-service.yaml), the service fronting Spin Router
+
+After deploying all of these resources, you will need to modify your Spinnaker Config. This will tell Clouddriver to routes requests through the `spin-doctor.spinnaker` service, the first of the proxies in our proxy chain. The KrakenD config for Spin Router will route requests to either of both of the Clouddrivers, based on the API.
+```yaml
+apiVersion: spinnaker.io/v1alpha2
+kind: SpinnakerService
+metadata:
+  name: spinnaker
+spec:
+  spinnakerConfig:
+    service-settings:
+      clouddriver:
+        artifactId: us-docker.pkg.dev/spinnaker-community/docker/clouddriver:5.74.4
+        address: spin-doctor.spinnaker
+        overrideBaseUrl: http://spin-doctor.spinnaker:7002/
+      gate:
+        env:
+          JAVA_OPTS: -Djdk.security.allowNonCaAnchor=true
+        kubernetes:
+          nodeSelector:
+            cloud.google.com/gke-nodepool: primary
+```
