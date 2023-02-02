@@ -16,8 +16,8 @@ The following instructions will guide you through deploying Go Clouddriver along
 - [go-clouddriver](../deployments/spin-go-clouddriver.yaml), is the Go rewrite of the Kubernetes portion of Clouddriver OSS.
 
 Resources not included in the image but are necessary for deployment:
-- [spin-doctor-service](deployments/spin-doctor-service.yaml), the service fronting Spin Doctor
-- [spin-router-service](deployments/spin-router-service.yaml), the service fronting Spin Router
+- [spin-doctor-service](../deployments/spin-doctor-service.yaml), the service fronting Spin Doctor
+- [spin-router-service](../deployments/spin-router-service.yaml), the service fronting Spin Router
 
 After deploying all of these resources, you will need to modify your Spinnaker Config. This will tell Clouddriver to routes requests through the `spin-doctor.spinnaker` service, the first of the proxies in our proxy chain. The KrakenD config for Spin Router will route requests to either of both of the Clouddrivers, based on the API.
 ```yaml
