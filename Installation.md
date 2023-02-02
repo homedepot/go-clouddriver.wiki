@@ -19,7 +19,7 @@ Resources not included in the image but are necessary for deployment:
 - [spin-doctor-service](../deployments/spin-doctor-service.yaml), the service fronting Spin Doctor
 - [spin-router-service](../deployments/spin-router-service.yaml), the service fronting Spin Router
 
-After deploying all of these resources, you will need to modify your Spinnaker Config. This will tell Clouddriver to routes requests through the `spin-doctor.spinnaker` service, the first of the proxies in our proxy chain. The KrakenD config for Spin Router will route requests to either of both of the Clouddrivers, based on the API.
+After deploying all of these resources, you will need to modify your Spinnaker Config. This will tell Clouddriver to route requests through the `spin-doctor.spinnaker` service, the first of the proxies in our proxy chain. The KrakenD config for Spin Doctor will route requests to either of both of the Clouddrivers or through Spin Router for Kubernetes endpoints.
 ```yaml
 apiVersion: spinnaker.io/v1alpha2
 kind: SpinnakerService
