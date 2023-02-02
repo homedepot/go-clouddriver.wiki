@@ -39,3 +39,6 @@ spec:
           nodeSelector:
             cloud.google.com/gke-nodepool: primary
 ```
+# SQL Cleanup
+
+Finally, for productions deployments make sure to add indexes for more frequently polled data and follow the SQL procedures document here: https://github.com/homedepot/go-clouddriver#mysql-indexes-and-cleanup.
