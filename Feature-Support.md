@@ -37,6 +37,7 @@ Welcome to the Go Clouddriver wiki!
 | `strategy.spinnaker.io/max-version-history`| ✔️ |
 | `strategy.spinnaker.io/recreate`| ✔️ |
 | `strategy.spinnaker.io/replace`|  ✔️ |
+| `strategy.spinnaker.io/server-side-apply`|  ✔️ |
 | `traffic.spinnaker.io/load-balancers`| ✔️ |
 
 ##### [Label Support](https://spinnaker.io/reference/providers/kubernetes-v2/#reserved-labels)
